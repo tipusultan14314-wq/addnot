@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Addton — Modern SaaS Landing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand"><div class="logo"></div> Addton</div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#showcase">How it works</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#cta" class="btn primary">Get started</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero container">
+    <h1>Where product ideas turn into <span class="gradient">delightful experiences</span></h1>
+    <p class="sub">A crisp front page built for speed and clarity. Drop in your copy, screenshots, and brand colors and ship.</p>
+    <div class="hero-cta">
+      <a class="btn primary" href="#cta">Start free</a>
+      <a class="btn" href="#showcase">See it in action</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><h3>2×</h3><p>Faster mock‑to‑code</p></div>
+      <div class="stat"><h3>98%</h3><p>Lighthouse score</p></div>
+      <div class="stat"><h3>0 deps</h3><p>No frameworks</p></div>
+    </div>
+  </header>
+
+  <section id="features" class="section container">
+    <h2>Built-in to help you launch</h2>
+    <p class="lead">Clean cards, glowing accents, and accessibility-first components so your content stands out.</p>
+    <div class="grid-3">
+      <article class="card"><div class="icon"></div><h3>Pixel‑close layout</h3><p>Responsive grid with fluid type scales.</p></article>
+      <article class="card"><div class="icon"></div><h3>Accessible by default</h3><p>High contrast palette, focusable controls, semantic HTML.</p></article>
+      <article class="card"><div class="icon"></div><h3>Glassy glow</h3><p>Soft gradients and neon edges for a premium feel.</p></article>
+    </div>
+  </section>
+
+  <section id="showcase" class="section container">
+    <div class="showcase">
+      <div class="screen"></div>
+      <div class="bullets">
+        <div class="bullet"><div class="dot"></div><div><h3>Drop-in hero</h3><p>Replace the heading, subcopy, and buttons.</p></div></div>
+        <div class="bullet"><div class="dot"></div><div><h3>Feature cards</h3><p>Three-up card grid that stacks gracefully on mobile.</p></div></div>
+        <div class="bullet"><div class="dot"></div><div><h3>Social proof</h3><p>Stats and quotes to boost conversion.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section container">
+    <h2>Loved by designers</h2>
+    <p class="lead">Short, credible snippets that make visitors feel confident.</p>
+    <div class="testis">
+      <div class="quote">“The layout was spot‑on with our Figma file within a day.”<div class="person"><div class="avatar"></div> Priya — Product Designer</div></div>
+      <div class="quote">“Subtle glow, crisp type, and great performance out of the box.”<div class="person"><div class="avatar"></div> Arjun — Engineer</div></div>
+      <div class="quote">“Finally a hero that actually looks good on mobile.”<div class="person"><div class="avatar"></div> Nisha — Founder</div></div>
+    </div>
+  </section>
+
+  <section id="cta" class="container">
+    <div class="cta">
+      <h2>Ready to launch Addton?</h2>
+      <p class="lead">Swap copy, drop in screenshots, and deploy.</p>
+      <div class="hero-cta"><a class="btn primary" href="#">Get started</a><a class="btn" href="#">View docs</a></div>
+    </div>
+  </section>
+
+  <footer>© <span id="year"></span> Addton. All rights reserved.</footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
